@@ -36,7 +36,7 @@ Name of the level this level unlocks when completed
 <details> <summary> <h1> Functions </h1> </summary>
 
 ## `func select_player()`
-Sets the first [Character](https://github.com/joaoCabralpv/die-and-recover/wiki/Cahracter) in the [PlayerArray](https://github.com/joaoCabralpv/die-and-recover/wiki/_new#var-selectedplayerindex-int) and prints the [PlayerArray]https://github.com/joaoCabralpv/die-and-recover/wiki/_new#var-selectedplayerindex-int) to the console
+Sets the first [Character](https://github.com/joaoCabralpv/die-and-recover/wiki/Cahracter) in the [PlayerArray](https://github.com/joaoCabralpv/die-and-recover/wiki/_new#var-selectedplayerindex-int) and prints the [PlayerArray](https://github.com/joaoCabralpv/die-and-recover/wiki/_new#var-selectedplayerindex-int) to the console
 ## `func setup_goals(goal:Goal)`
 Pushes the `goal` passed to the corresponding array according to it's [type](https://github.com/joaoCabralpv/die-and-recover/wiki/Goal#export-var-typetypesgoaltype) 
 
