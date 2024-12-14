@@ -1,9 +1,20 @@
 [Home](https://github.com/joaoCabralpv/die-and-recover/wiki)
 
-* [Home](https://github.com/joaoCabralpv/die-and-recover/wiki)
-* [Autoloads](https://docs.godotengine.org/en/stable/tutorials/scripting/singletons_autoload.html)
-   * [Extra](https://github.com/joaoCabralpv/die-and-recover/wiki/Extra)
-   * [Gravity](https://github.com/joaoCabralpv/die-and-recover/wiki/Gravity)
-   * [Types](https://github.com/joaoCabralpv/die-and-recover/wiki/Types)
-   * [UnlockedLevels](https://github.com/joaoCabralpv/die-and-recover/wiki/UnlockedLevels)
+<details><summary>
+<a href="https://docs.godotengine.org/en/stable/tutorials/scripting/singletons_autoload.html">Autoloads</a>
+</summary>
+
+* [Extra](https://github.com/joaoCabralpv/die-and-recover/wiki/Extra)
+* [Gravity](https://github.com/joaoCabralpv/die-and-recover/wiki/Gravity)
+* [Types](https://github.com/joaoCabralpv/die-and-recover/wiki/Types)
+* [UnlockedLevels](https://github.com/joaoCabralpv/die-and-recover/wiki/UnlockedLevels)
+
+</details>
+
+<details><summary>
+Scenes
+</summary>
+
+* [Root](https://github.com/joaoCabralpv/die-and-recover/wiki/Root)
+
 
