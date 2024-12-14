@@ -2,6 +2,8 @@
 **Inherits [Area2D](https://docs.godotengine.org/en/stable/classes/class_area2d.html**
 **Location [/nodes/goal.gd](https://github.com/joaoCabralpv/die-and-recover/blob/master/nodes/goal.gd)**
 
+A goal can is activated if it at least one [Character](https://github.com/joaoCabralpv/die-and-recover/wiki/Cahracter) is colliding with it
+
 # Variables
 ## `@export var Type:Types.GoalType`
 The goal type. There are two goal types. 
