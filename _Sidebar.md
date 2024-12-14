@@ -12,6 +12,7 @@ Scenes
 * [Character](https://github.com/joaoCabralpv/die-and-recover/wiki/Cahracter)
 * [Door](https://github.com/joaoCabralpv/die-and-recover/wiki/Door)
 * [Goal](https://github.com/joaoCabralpv/die-and-recover/wiki/Goal)
+* [Level](https://github.com/joaoCabralpv/die-and-recover/wiki/Level)
 
 </details>
 
@@ -23,6 +24,6 @@ Scenes
 * [Gravity](https://github.com/joaoCabralpv/die-and-recover/wiki/Gravity)
 * [Types](https://github.com/joaoCabralpv/die-and-recover/wiki/Types)
 * [UnlockedLevels](https://github.com/joaoCabralpv/die-and-recover/wiki/UnlockedLevels)
-* [Level](https://github.com/joaoCabralpv/die-and-recover/wiki/Level)
+
 
 </details>
