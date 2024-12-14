@@ -3,8 +3,8 @@
 
 **Location [/scenes/root_scene](https://github.com/joaoCabralpv/die-and-recover/tree/master/scenes/root_scene)**
 
-The root node is the parent most other nodes(exept autoloads and the root node from godot)
-This nodes handles creating and destroing scenes like levels and menus
+The root node is the parent most other nodes(except autoloads and the root node from godot)
+This nodes handles creating and destroying scenes like levels and menus
 
 # Fuctions
 ## `func _ready():`
