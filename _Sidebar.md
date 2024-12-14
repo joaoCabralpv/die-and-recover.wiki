@@ -11,6 +11,7 @@ Scenes
 
 * [Character](https://github.com/joaoCabralpv/die-and-recover/wiki/Cahracter)
 * [Door](https://github.com/joaoCabralpv/die-and-recover/wiki/Door)
+* [Goal](https://github.com/joaoCabralpv/die-and-recover/wiki/Goal)
 
 </details>
 
