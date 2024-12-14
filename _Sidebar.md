@@ -23,5 +23,6 @@ Scenes
 * [Gravity](https://github.com/joaoCabralpv/die-and-recover/wiki/Gravity)
 * [Types](https://github.com/joaoCabralpv/die-and-recover/wiki/Types)
 * [UnlockedLevels](https://github.com/joaoCabralpv/die-and-recover/wiki/UnlockedLevels)
+* [Level](https://github.com/joaoCabralpv/die-and-recover/wiki/Level)
 
 </details>
