@@ -10,6 +10,7 @@ Scenes
 <details><summary>Custom types</summary>
 
 * [Character](https://github.com/joaoCabralpv/die-and-recover/wiki/Cahracter)
+* [Door](https://github.com/joaoCabralpv/die-and-recover/wiki/Door)
 
 </details>
 
