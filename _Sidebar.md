@@ -1,6 +1,19 @@
 [Home](https://github.com/joaoCabralpv/die-and-recover/wiki)
 
 <details><summary>
+Scenes
+</summary>
+
+* [Root](https://github.com/joaoCabralpv/die-and-recover/wiki/Root)
+</details>
+
+<details><summary>Custom types</summary>
+
+* [Character](https://github.com/joaoCabralpv/die-and-recover/wiki/Cahracter)
+
+</details>
+
+<details><summary>
 <a href="https://docs.godotengine.org/en/stable/tutorials/scripting/singletons_autoload.html">Autoloads</a>
 </summary>
 
@@ -10,11 +23,3 @@
 * [UnlockedLevels](https://github.com/joaoCabralpv/die-and-recover/wiki/UnlockedLevels)
 
 </details>
-
-<details><summary>
-Scenes
-</summary>
-
-* [Root](https://github.com/joaoCabralpv/die-and-recover/wiki/Root)
-
-
