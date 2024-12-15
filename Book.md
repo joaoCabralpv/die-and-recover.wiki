@@ -1,5 +1,5 @@
 # Book 
-**Class [Character](https://github.com/joaoCabralpv/die-and-recover/wiki/Cahracter)**
+**Class [Character](https://github.com/joaoCabralpv/die-and-recover/wiki/Character)**
 
 **Location [/scenes/characters/book](https://github.com/joaoCabralpv/die-and-recover/tree/master/scenes/characters/book)**
 
