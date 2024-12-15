@@ -16,6 +16,7 @@ Scenes
 * [LevelButton](https://github.com/joaoCabralpv/die-and-recover/wiki/LevelButton)
 * [LevelMenuButton](https://github.com/joaoCabralpv/die-and-recover/wiki/LevelMenuButton)
 * [LimitCamera](https://github.com/joaoCabralpv/die-and-recover/wiki/LimitCamera)
+* [Recovery](https://github.com/joaoCabralpv/die-and-recover/wiki/Recovery)
 
 </details>
 
