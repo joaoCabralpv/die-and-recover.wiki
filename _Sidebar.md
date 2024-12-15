@@ -20,6 +20,10 @@ Scenes
 
 </details>
 
+<details><summary>Characters</summary>
+
+* [Book](https://github.com/joaoCabralpv/die-and-recover/wiki/Book)
+
 <details><summary>
 <a href="https://docs.godotengine.org/en/stable/tutorials/scripting/singletons_autoload.html">Autoloads</a>
 </summary>
@@ -28,6 +32,5 @@ Scenes
 * [Gravity](https://github.com/joaoCabralpv/die-and-recover/wiki/Gravity)
 * [Types](https://github.com/joaoCabralpv/die-and-recover/wiki/Types)
 * [UnlockedLevels](https://github.com/joaoCabralpv/die-and-recover/wiki/UnlockedLevels)
-
 
 </details>
