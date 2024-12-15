@@ -24,6 +24,8 @@ Scenes
 
 * [Book](https://github.com/joaoCabralpv/die-and-recover/wiki/Book)
 
+</details>
+
 <details><summary>
 <a href="https://docs.godotengine.org/en/stable/tutorials/scripting/singletons_autoload.html">Autoloads</a>
 </summary>
