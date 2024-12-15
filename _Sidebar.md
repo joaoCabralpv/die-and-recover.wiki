@@ -13,6 +13,7 @@ Scenes
 * [Door](https://github.com/joaoCabralpv/die-and-recover/wiki/Door)
 * [Goal](https://github.com/joaoCabralpv/die-and-recover/wiki/Goal)
 * [Level](https://github.com/joaoCabralpv/die-and-recover/wiki/Level)
+* [LevelButton](https://github.com/joaoCabralpv/die-and-recover/wiki/LevelButton)
 
 </details>
 
