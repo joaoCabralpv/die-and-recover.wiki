@@ -2,6 +2,8 @@
 **Inherits [Area2D](https://docs.godotengine.org/en/stable/classes/class_area2d.html)
 **Location [/nodes/level_button.gd](https://github.com/joaoCabralpv/die-and-recover/blob/master/nodes/level_button.gd)**
 
+A button that can be placed in levels and be pressed by characters
+
 # Signals
 ## `signal pressed`
 This signal is emitted when a [Character](https://github.com/joaoCabralpv/die-and-recover/wiki/Cahracter) collides with the button and there are no other characters already colliding with the button
