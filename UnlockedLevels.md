@@ -9,7 +9,7 @@ UnlockedLevels stores what levels are unlocked.
 # Variables
 ## `_UnlockedLevels: Array[String]`
 Stores which levels are unlocked
-This variable shouldn't be accessed directly outside of this script
+This variable shouldn't be written directly outside of this script
 
 ##  `AllUnlocked`
 If this variable is true then all levels will be unlocked
