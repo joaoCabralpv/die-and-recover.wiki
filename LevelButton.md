@@ -7,10 +7,9 @@ A button that can be placed in levels and be pressed by characters
 
 # Signals
 ## `signal pressed`
-This signal is emitted when a [Character](https://github.com/joaoCabralpv/die-and-recover/wiki/Cahracter) collides with the button and there are no other characters already colliding with the button
+This signal is emitted when the button is pressed
 ## `signal released`
-This signal is emitted when all [Characters](https://github.com/joaoCabralpv/die-and-recover/wiki/Cahracter) leave the button
-
+This signal is emitted when the button is released
 # Variables
 ## `var characters_colliding: int`
 The number of characters that are colliding with the button
