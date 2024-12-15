@@ -7,5 +7,5 @@ Recovers [Charecters](https://github.com/joaoCabralpv/die-and-recover/wiki/Cahra
 All of implementation is written on an extra script
 
 # Variables
-## var typingName:bool
+## `var typingName:bool`
 True if someone is a [Charecter](https://github.com/joaoCabralpv/die-and-recover/wiki/Cahracter) is using the recovery center
