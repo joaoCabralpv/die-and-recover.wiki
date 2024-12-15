@@ -17,4 +17,4 @@ The number of [Characters](https://github.com/joaoCabralpv/die-and-recover/wiki/
 Called when a body enters the Goal and increments `colliding` if it's type is [Characters](https://github.com/joaoCabralpv/die-and-recover/wiki/Character) 
 
 ## `func _on_body_entered(body)`
-Called when a body exits the Goal and decrements `colliding` if it's type is [Characters](https://github.com/joaoCabralpv/die-and-recover/wiki/Character 
+Called when a body exits the Goal and decrements `colliding` if it's type is [Characters](https://github.com/joaoCabralpv/die-and-recover/wiki/Character)
