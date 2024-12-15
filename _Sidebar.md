@@ -23,6 +23,7 @@ Scenes
 <details><summary>Characters</summary>
 
 * [Book](https://github.com/joaoCabralpv/die-and-recover/wiki/Book)
+* [Lyrics Booklet](https://github.com/joaoCabralpv/die-and-recover/wiki/LyricsBooklet)
 
 </details>
 
