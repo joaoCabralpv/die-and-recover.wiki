@@ -9,7 +9,7 @@ Scenes
 
 <details><summary>Custom types</summary>
 
-* [Character](https://github.com/joaoCabralpv/die-and-recover/wiki/Cahracter)
+* [Character](https://github.com/joaoCabralpv/die-and-recover/wiki/Character)
 * [Door](https://github.com/joaoCabralpv/die-and-recover/wiki/Door)
 * [Goal](https://github.com/joaoCabralpv/die-and-recover/wiki/Goal)
 * [Level](https://github.com/joaoCabralpv/die-and-recover/wiki/Level)
