@@ -1,7 +1,7 @@
 # LyricsBooklet
 **Class [Character](https://github.com/joaoCabralpv/die-and-recover/wiki/Cahracter)**
 
-**Location (/scenes/characters/lyrics_booklet)[https://github.com/joaoCabralpv/die-and-recover/tree/master/scenes/characters/lyrics_booklet]**
+**Location [/scenes/characters/lyrics_booklet](https://github.com/joaoCabralpv/die-and-recover/tree/master/scenes/characters/lyrics_booklet)**
 
 Lyrics Booklet is  uses the same asset as book but with the poorly drawn logical negation symbol followed by the word "Book" in, both red on top
 
