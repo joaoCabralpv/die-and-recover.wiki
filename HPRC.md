@@ -22,5 +22,17 @@ The [Level](https://github.com/joaoCabralpv/die-and-recover/wiki/Level) the HPRC
 
 This variable should NOT be writen to.
 
-## var PlayerArray:Array[Character]
+## `var PlayerArray:Array[Character]`
 The [Characters](https://github.com/joaoCabralpv/die-and-recover/wiki/Character) that are currently colliding with the HPRC
+
+# Functions
+## `func _on_area_2d_body_entered(body)`
+Pushes `body` to [`PlayerArray`](https://github.com/joaoCabralpv/die-and-recover/wiki/HPRC/_edit#var-playerarrayarraycharacter) if it is a  [Character](https://github.com/joaoCabralpv/die-and-recover/wiki/Character)
+
+## `func _on_area_2d_body_exited(body)`
+Erases `body` to [PlayerArray](https://github.com/joaoCabralpv/die-and-recover/wiki/HPRC/_edit#var-playerarrayarraycharacter) if it is a  [Character](https://github.com/joaoCabralpv/die-and-recover/wiki/Character)
+
+## `hprc_handler()`
+Makes the HPRC keyboard visible, sets [`typingName`](https://github.com/joaoCabralpv/die-and-recover/wiki/Recovery#var-typingnamebool) to true and sets [`in_hprc`](https://github.com/joaoCabralpv/die-and-recover/wiki/Character#var-in_hprc-bool) in all [`Characters`](https://github.com/joaoCabralpv/die-and-recover/wiki/Character) in [`CharacterArray`](https://github.com/joaoCabralpv/die-and-recover/wiki/HPRC/_edit#var-playerarrayarraycharacter) to ture
+
+## `func typing_handler()`
