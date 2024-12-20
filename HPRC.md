@@ -33,6 +33,10 @@ Pushes `body` to [`PlayerArray`](https://github.com/joaoCabralpv/die-and-recover
 Erases `body` to [PlayerArray](https://github.com/joaoCabralpv/die-and-recover/wiki/HPRC/_edit#var-playerarrayarraycharacter) if it is a  [Character](https://github.com/joaoCabralpv/die-and-recover/wiki/Character)
 
 ## `hprc_handler()`
-Makes the HPRC keyboard visible, sets [`typingName`](https://github.com/joaoCabralpv/die-and-recover/wiki/Recovery#var-typingnamebool) to true and sets [`in_hprc`](https://github.com/joaoCabralpv/die-and-recover/wiki/Character#var-in_hprc-bool) in all [`Characters`](https://github.com/joaoCabralpv/die-and-recover/wiki/Character) in [`CharacterArray`](https://github.com/joaoCabralpv/die-and-recover/wiki/HPRC/_edit#var-playerarrayarraycharacter) to ture
+Makes the HPRC keyboard visible, sets [`typingName`](https://github.com/joaoCabralpv/die-and-recover/wiki/Recovery#var-typingnamebool) to true and sets [`in_hprc`](https://github.com/joaoCabralpv/die-and-recover/wiki/Character#var-in_hprc-bool) in all [`Characters`](https://github.com/joaoCabralpv/die-and-recover/wiki/Character) in [`CharacterArray`](https://github.com/joaoCabralpv/die-and-recover/wiki/HPRC/_edit#var-playerarrayarraycharacter) to true
 
 ## `func typing_handler()`
+Recovers dad character if it's name is typed
+
+## `func exit_hprc()`
+Called when HPRC stops being used(when a character is recovered or when ESC is pressed)
