@@ -5,6 +5,7 @@ Scenes
 </summary>
 
 * [Root](https://github.com/joaoCabralpv/die-and-recover/wiki/Root)
+* [HPRC](https://github.com/joaoCabralpv/die-and-recover/wiki/HPRC)
 </details>
 
 <details><summary>Custom types</summary>
