@@ -40,3 +40,6 @@ Recovers dad character if it's name is typed
 
 ## `func exit_hprc()`
 Called when HPRC stops being used(when a character is recovered or when ESC is pressed)
+
+## `func _process(_delta)`
+
